@@ -1,0 +1,16 @@
+{
+  "name": "dead-air",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "client"
+  ],
+  "scripts": {
+    "dev": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "server": "npm start --prefix server",
+    "test": "node --test tests/unit/*.test.js",
+    "server:smoke": "npm run smoke --prefix server"
+  }
+}

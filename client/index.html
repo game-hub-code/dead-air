@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>DEAD AIR</title>
+  <style>
+    html, body {
+      margin: 0; padding: 0; background: #08090D; height: 100%;
+      overflow: hidden; overscroll-behavior: none;
+      -webkit-user-select: none; user-select: none;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-touch-callout: none;
+    }
+    #game-root {
+      width: 100vw; height: 100vh; display: flex; align-items: center; justify-content: center;
+      padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+      box-sizing: border-box;
+    }
+    /* touch-action: none stops the browser's own pinch/scroll/double-tap
+       gestures from fighting the on-screen controls mid-run. */
+    canvas { image-rendering: pixelated; touch-action: none; display: block; }
+  </style>
+</head>
+<body>
+  <div id="game-root"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
