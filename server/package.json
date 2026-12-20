@@ -1,0 +1,21 @@
+{
+  "name": "dead-air-server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Authoritative multiplayer server for DEAD AIR (Socket.IO + Express).",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.7.5"
+  }
+}
